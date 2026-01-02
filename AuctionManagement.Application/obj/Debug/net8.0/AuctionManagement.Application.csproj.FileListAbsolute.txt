@@ -1,0 +1,15 @@
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Application\bin\Debug\net8.0\AuctionManagement.Application.deps.json
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Application\bin\Debug\net8.0\AuctionManagement.Application.dll
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Application\bin\Debug\net8.0\AuctionManagement.Application.pdb
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Application\bin\Debug\net8.0\AuctionManagement.dll
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Application\bin\Debug\net8.0\AuctionManagement.pdb
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Application\obj\Debug\net8.0\AuctionManagement.Application.csproj.AssemblyReference.cache
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Application\obj\Debug\net8.0\AuctionManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Application\obj\Debug\net8.0\AuctionManagement.Application.AssemblyInfoInputs.cache
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Application\obj\Debug\net8.0\AuctionManagement.Application.AssemblyInfo.cs
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Application\obj\Debug\net8.0\AuctionManagement.Application.csproj.CoreCompileInputs.cache
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Application\obj\Debug\net8.0\AuctionM.DA5A4B57.Up2Date
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Application\obj\Debug\net8.0\AuctionManagement.Application.dll
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Application\obj\Debug\net8.0\refint\AuctionManagement.Application.dll
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Application\obj\Debug\net8.0\AuctionManagement.Application.pdb
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Application\obj\Debug\net8.0\ref\AuctionManagement.Application.dll

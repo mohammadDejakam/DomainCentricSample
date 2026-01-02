@@ -1,0 +1,132 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "Application.Contract/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "AuctionManagement.Framework.Application": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Application.Contract.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Application.Contract.dll": {}
+        }
+      },
+      "AuctionManagement/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/AuctionManagement.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/AuctionManagement.dll": {}
+        }
+      },
+      "AuctionManagement.Framework.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/AuctionManagement.Framework.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/AuctionManagement.Framework.Application.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Application.Contract/1.0.0": {
+      "type": "project",
+      "path": "../Application.Contract/Application.Contract.csproj",
+      "msbuildProject": "../Application.Contract/Application.Contract.csproj"
+    },
+    "AuctionManagement/1.0.0": {
+      "type": "project",
+      "path": "../AuctionManagement/AuctionManagement.csproj",
+      "msbuildProject": "../AuctionManagement/AuctionManagement.csproj"
+    },
+    "AuctionManagement.Framework.Application/1.0.0": {
+      "type": "project",
+      "path": "../AuctionManagement.Framework.Application/AuctionManagement.Framework.Application.csproj",
+      "msbuildProject": "../AuctionManagement.Framework.Application/AuctionManagement.Framework.Application.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "Application.Contract >= 1.0.0",
+      "AuctionManagement >= 1.0.0",
+      "AuctionManagement.Framework.Application >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\ASUS\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\AuctionManagement.Application\\AuctionManagement.Application.csproj",
+      "projectName": "AuctionManagement.Application",
+      "projectPath": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\AuctionManagement.Application\\AuctionManagement.Application.csproj",
+      "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+      "outputPath": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\AuctionManagement.Application\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\Application.Contract\\Application.Contract.csproj": {
+              "projectPath": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\Application.Contract\\Application.Contract.csproj"
+            },
+            "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\AuctionManagement.Framework.Application\\AuctionManagement.Framework.Application.csproj": {
+              "projectPath": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\AuctionManagement.Framework.Application\\AuctionManagement.Framework.Application.csproj"
+            },
+            "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\AuctionManagement\\AuctionManagement.csproj": {
+              "projectPath": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\AuctionManagement\\AuctionManagement.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Users\\ASUS\\.dotnet\\sdk\\8.0.413/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

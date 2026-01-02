@@ -1,0 +1,11 @@
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Framework.Application\bin\Debug\net8.0\AuctionManagement.Framework.Application.deps.json
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Framework.Application\bin\Debug\net8.0\AuctionManagement.Framework.Application.dll
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Framework.Application\bin\Debug\net8.0\AuctionManagement.Framework.Application.pdb
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Framework.Application\obj\Debug\net8.0\AuctionManagement.Framework.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Framework.Application\obj\Debug\net8.0\AuctionManagement.Framework.Application.AssemblyInfoInputs.cache
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Framework.Application\obj\Debug\net8.0\AuctionManagement.Framework.Application.AssemblyInfo.cs
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Framework.Application\obj\Debug\net8.0\AuctionManagement.Framework.Application.csproj.CoreCompileInputs.cache
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Framework.Application\obj\Debug\net8.0\AuctionManagement.Framework.Application.dll
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Framework.Application\obj\Debug\net8.0\refint\AuctionManagement.Framework.Application.dll
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Framework.Application\obj\Debug\net8.0\AuctionManagement.Framework.Application.pdb
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\AuctionManagement.Framework.Application\obj\Debug\net8.0\ref\AuctionManagement.Framework.Application.dll

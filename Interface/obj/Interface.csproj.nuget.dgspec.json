@@ -1,0 +1,198 @@
+{
+  "format": 1,
+  "restore": {
+    "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\Interface\\Interface.csproj": {}
+  },
+  "projects": {
+    "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\Application.Contract\\Application.Contract.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\Application.Contract\\Application.Contract.csproj",
+        "projectName": "Application.Contract",
+        "projectPath": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\Application.Contract\\Application.Contract.csproj",
+        "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+        "outputPath": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\Application.Contract\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\AuctionManagement.Framework.Application\\AuctionManagement.Framework.Application.csproj": {
+                "projectPath": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\AuctionManagement.Framework.Application\\AuctionManagement.Framework.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\ASUS\\.dotnet\\sdk\\8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\AuctionManagement.Framework.Application\\AuctionManagement.Framework.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\AuctionManagement.Framework.Application\\AuctionManagement.Framework.Application.csproj",
+        "projectName": "AuctionManagement.Framework.Application",
+        "projectPath": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\AuctionManagement.Framework.Application\\AuctionManagement.Framework.Application.csproj",
+        "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+        "outputPath": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\AuctionManagement.Framework.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\ASUS\\.dotnet\\sdk\\8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\Interface\\Interface.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\Interface\\Interface.csproj",
+        "projectName": "Interface",
+        "projectPath": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\Interface\\Interface.csproj",
+        "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+        "outputPath": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\Interface\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\Application.Contract\\Application.Contract.csproj": {
+                "projectPath": "E:\\TahlileDateh\\Resources\\DDD And Microservices\\Dejoo\\1-Course\\Session04\\DomainCentricLayer\\Application.Contract\\Application.Contract.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Autofac": {
+              "target": "Package",
+              "version": "[8.4.0, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.19, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\ASUS\\.dotnet\\sdk\\8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

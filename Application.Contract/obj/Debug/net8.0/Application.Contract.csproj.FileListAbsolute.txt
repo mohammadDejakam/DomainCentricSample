@@ -1,0 +1,15 @@
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\Application.Contract\bin\Debug\net8.0\Application.Contract.deps.json
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\Application.Contract\bin\Debug\net8.0\Application.Contract.dll
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\Application.Contract\bin\Debug\net8.0\Application.Contract.pdb
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\Application.Contract\obj\Debug\net8.0\Application.Contract.GeneratedMSBuildEditorConfig.editorconfig
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\Application.Contract\obj\Debug\net8.0\Application.Contract.AssemblyInfoInputs.cache
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\Application.Contract\obj\Debug\net8.0\Application.Contract.AssemblyInfo.cs
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\Application.Contract\obj\Debug\net8.0\Application.Contract.csproj.CoreCompileInputs.cache
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\Application.Contract\obj\Debug\net8.0\Application.Contract.dll
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\Application.Contract\obj\Debug\net8.0\refint\Application.Contract.dll
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\Application.Contract\obj\Debug\net8.0\Application.Contract.pdb
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\Application.Contract\obj\Debug\net8.0\ref\Application.Contract.dll
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\Application.Contract\bin\Debug\net8.0\AuctionManagement.Framework.Application.dll
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\Application.Contract\bin\Debug\net8.0\AuctionManagement.Framework.Application.pdb
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\Application.Contract\obj\Debug\net8.0\Application.Contract.csproj.AssemblyReference.cache
+E:\TahlileDateh\Resources\DDD And Microservices\Dejoo\1-Course\Session04\DomainCentricLayer\Application.Contract\obj\Debug\net8.0\Applicat.4C54754D.Up2Date
